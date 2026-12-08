@@ -931,6 +931,11 @@ _nk_bindings_seat_free(gpointer data)
     xkb_keymap_unref(self->keymap);
     xkb_state_unref(self->state);
 
+#ifdef NK_XKBCOMMON_HAS_COMPOSE
+    xkb_compose_state_unref(self->compose.state);
+    xkb_compose_table_unref(self->compose.table);
+#endif
+
     xkb_context_unref(self->context);
 
     g_free(self);
