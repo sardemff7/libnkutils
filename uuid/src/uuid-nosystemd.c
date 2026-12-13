@@ -35,7 +35,6 @@
 #include <string.h>
 
 #include <glib.h>
-#include <uuid.h>
 
 #include "nkutils-uuid.h"
 #include "uuid-internal.h"
